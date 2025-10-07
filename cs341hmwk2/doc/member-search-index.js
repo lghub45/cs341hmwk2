@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"cs341hmwk2","c":"PlayScrab","l":"main(String[])","u":"main(java.lang.String[])"},{"p":"cs341hmwk2","c":"PlayScrab","l":"PlayScrab()","u":"%3Cinit%3E()"}];updateSearchResults();

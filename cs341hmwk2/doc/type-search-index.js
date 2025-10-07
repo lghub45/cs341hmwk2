@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"cs341hmwk2","l":"PlayScrab"}];updateSearchResults();
